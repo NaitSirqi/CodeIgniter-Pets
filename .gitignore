@@ -1,0 +1,17 @@
+/vendor/
+/writable/
+/node_modules/
+/.env
+
+# logs e cache
+*.log
+/cache/
+/logs/
+
+# IDE
+.vscode/
+.idea/
+
+# sistema
+.DS_Store
+Thumbs.db
